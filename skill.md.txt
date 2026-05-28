@@ -1,0 +1,33 @@
+# Embedded Systems Project Generator
+
+**Name:** embedded-systems-guide  
+**Version:** 1.0.0  
+**Description:** Generate equipment lists, code, and build instructions for any embedded systems project  
+**Author:** Your Name  
+
+## Capabilities
+
+This skill helps you build embedded systems projects by providing:
+
+1. **Hardware Equipment List** - Complete list of components with specifications and approximate costs
+2. **Complete Code** - Arduino, Python (MicroPython/CircuitPython), or C++ code ready to upload
+3. **Step-by-Step Build Instructions** - Detailed assembly guide with wiring diagrams
+4. **Troubleshooting Guide** - Common issues and solutions
+5. **Project Variations** - Ideas to expand and customize your project
+
+## Activation Keywords
+
+- embedded project
+- build [topic]
+- arduino project
+- raspberry pi project
+- microcontroller project
+- electronics project
+- IoT project
+
+## Usage Examples
+
+- "Build a temperature monitoring system"
+- "Create a smart home light controller"
+- "Make a robot arm controller"
+- "Design a weather station"

@@ -1,0 +1,347 @@
+{
+  "sensors": {
+    "dht11_temperature_humidity": {
+      "name": "DHT11 Temperature & Humidity Sensor",
+      "type": "sensor",
+      "category": "environmental",
+      "price_usd": 3.00,
+      "voltage": "3.3-5V",
+      "interface": "digital",
+      "description": "Basic temperature and humidity sensor"
+    },
+    "dht22_temperature_humidity": {
+      "name": "DHT22 Temperature & Humidity Sensor",
+      "type": "sensor",
+      "category": "environmental",
+      "price_usd": 5.00,
+      "voltage": "3.3-5V",
+      "interface": "digital",
+      "description": "More accurate temperature and humidity sensor"
+    },
+    "ultrasonic_hc_sr04": {
+      "name": "HC-SR04 Ultrasonic Distance Sensor",
+      "type": "sensor",
+      "category": "distance",
+      "price_usd": 2.50,
+      "voltage": "5V",
+      "interface": "digital",
+      "description": "Measures distance 2cm-400cm using ultrasonic waves"
+    },
+    "pir_motion_sensor": {
+      "name": "HC-SR501 PIR Motion Sensor",
+      "type": "sensor",
+      "category": "motion",
+      "price_usd": 3.50,
+      "voltage": "5-12V",
+      "interface": "digital",
+      "description": "Detects human motion in 7-meter range"
+    },
+    "mq2_gas_sensor": {
+      "name": "MQ-2 Gas Smoke Sensor",
+      "type": "sensor",
+      "category": "environmental",
+      "price_usd": 4.00,
+      "voltage": "5V",
+      "interface": "analog",
+      "description": "Detects smoke, LPG, methane, hydrogen"
+    },
+    "bmp280_pressure": {
+      "name": "BMP280 Barometric Pressure Sensor",
+      "type": "sensor",
+      "category": "environmental",
+      "price_usd": 6.00,
+      "voltage": "1.71-3.6V",
+      "interface": "I2C/SPI",
+      "description": "High precision pressure and temperature sensor"
+    },
+    "photoresistor": {
+      "name": "Photoresistor Light Sensor",
+      "type": "sensor",
+      "category": "light",
+      "price_usd": 0.50,
+      "voltage": "3.3-5V",
+      "interface": "analog",
+      "description": "Detects light intensity"
+    },
+    "flex_sensor": {
+      "name": "Flex Sensor (2.2 inch)",
+      "type": "sensor",
+      "category": "position",
+      "price_usd": 6.00,
+      "voltage": "5V",
+      "interface": "analog",
+      "description": "Measures bending/flexing angle"
+    }
+  },
+  "actuators": {
+    "servo_motor_sg90": {
+      "name": "SG90 Micro Servo Motor",
+      "type": "actuator",
+      "category": "rotation",
+      "price_usd": 1.50,
+      "voltage": "4.8-6V",
+      "interface": "PWM",
+      "description": "Small servo motor, 180 degree rotation"
+    },
+    "servo_motor_mg996r": {
+      "name": "MG996R High Torque Servo",
+      "type": "actuator",
+      "category": "rotation",
+      "price_usd": 8.00,
+      "voltage": "4.8-7.2V",
+      "interface": "PWM",
+      "description": "High torque servo motor for heavier loads"
+    },
+    "stepper_motor_28byj": {
+      "name": "28BYJ-48 Stepper Motor with Driver",
+      "type": "actuator",
+      "category": "rotation",
+      "price_usd": 4.00,
+      "voltage": "5V",
+      "interface": "ULN2003 driver",
+      "description": "5V stepper motor for precise positioning"
+    },
+    "dc_motor_6v": {
+      "name": "6V DC Motor with Wheels",
+      "type": "actuator",
+      "category": "rotation",
+      "price_usd": 3.00,
+      "voltage": "3-6V",
+      "interface": "motor driver",
+      "description": "DC motor for robot wheels"
+    },
+    "relay_module_4ch": {
+      "name": "4-Channel Relay Module",
+      "type": "actuator",
+      "category": "switching",
+      "price_usd": 4.50,
+      "voltage": "5V",
+      "interface": "digital",
+      "description": "Control high voltage AC devices (10A per channel)"
+    },
+    "led_rgb": {
+      "name": "RGB LED",
+      "type": "actuator",
+      "category": "display",
+      "price_usd": 0.30,
+      "voltage": "3-5V",
+      "interface": "digital (3 pins)",
+      "description": "Multi-color LED with RGB control"
+    },
+    "buzzer_active": {
+      "name": "Active Buzzer",
+      "type": "actuator",
+      "category": "audio",
+      "price_usd": 0.50,
+      "voltage": "3.3-5V",
+      "interface": "digital",
+      "description": "Produces sound when activated"
+    },
+    "lcd_1602_i2c": {
+      "name": "16x2 LCD Display with I2C",
+      "type": "actuator",
+      "category": "display",
+      "price_usd": 4.00,
+      "voltage": "5V",
+      "interface": "I2C",
+      "description": "Text display module"
+    }
+  },
+  "controllers": {
+    "arduino_uno": {
+      "name": "Arduino Uno R3",
+      "type": "controller",
+      "category": "microcontroller",
+      "price_usd": 25.00,
+      "voltage": "5V",
+      "interface": "USB",
+      "description": "Most popular Arduino board, ATmega328P"
+    },
+    "arduino_nano": {
+      "name": "Arduino Nano",
+      "type": "controller",
+      "category": "microcontroller",
+      "price_usd": 12.00,
+      "voltage": "5V",
+      "interface": "Mini USB",
+      "description": "Compact Arduino board"
+    },
+    "esp8266_nodemcu": {
+      "name": "ESP8266 NodeMCU",
+      "type": "controller",
+      "category": "microcontroller",
+      "price_usd": 8.00,
+      "voltage": "3.3V",
+      "interface": "Micro USB, WiFi",
+      "description": "WiFi-enabled microcontroller"
+    },
+    "esp32_dev": {
+      "name": "ESP32 Development Board",
+      "type": "controller",
+      "category": "microcontroller",
+      "price_usd": 10.00,
+      "voltage": "3.3V",
+      "interface": "Micro USB, WiFi, Bluetooth",
+      "description": "WiFi + Bluetooth dual-core microcontroller"
+    },
+    "raspberry_pi_pico": {
+      "name": "Raspberry Pi Pico",
+      "type": "controller",
+      "category": "microcontroller",
+      "price_usd": 6.00,
+      "voltage": "3.3V",
+      "interface": "Micro USB",
+      "description": "RP2040 microcontroller board"
+    },
+    "raspberry_pi_4": {
+      "name": "Raspberry Pi 4 Model B",
+      "type": "controller",
+      "category": "single-board-computer",
+      "price_usd": 75.00,
+      "voltage": "5V USB-C",
+      "interface": "USB, HDMI, Ethernet, WiFi, Bluetooth",
+      "description": "Full Linux computer in credit card size"
+    }
+  },
+  "connectivity": {
+    "wifi_module_esp01": {
+      "name": "ESP-01 WiFi Module",
+      "type": "connectivity",
+      "category": "wireless",
+      "price_usd": 3.00,
+      "voltage": "3.3V",
+      "interface": "UART",
+      "description": "Simple WiFi module for Arduino"
+    },
+    "bluetooth_hc05": {
+      "name": "HC-05 Bluetooth Module",
+      "type": "connectivity",
+      "category": "wireless",
+      "price_usd": 5.00,
+      "voltage": "3.6-6V",
+      "interface": "UART",
+      "description": "Bluetooth serial communication"
+    },
+    "rfid_rc522": {
+      "name": "RC522 RFID Reader",
+      "type": "connectivity",
+      "category": "identification",
+      "price_usd": 5.00,
+      "voltage": "3.3V",
+      "interface": "SPI",
+      "description": "Read MIFARE RFID cards"
+    }
+  },
+  "power": {
+    "battery_9v": {
+      "name": "9V Battery with Connector",
+      "type": "power",
+      "category": "battery",
+      "price_usd": 4.00,
+      "voltage": "9V",
+      "interface": "DC",
+      "description": "Portable power source"
+    },
+    "battery_holder_aa4": {
+      "name": "4x AA Battery Holder",
+      "type": "power",
+      "category": "battery",
+      "price_usd": 2.00,
+      "voltage": "6V",
+      "interface": "DC",
+      "description": "Holds 4 AA batteries"
+    },
+    "usb_power_bank": {
+      "name": "USB Power Bank 10000mAh",
+      "type": "power",
+      "category": "battery",
+      "price_usd": 15.00,
+      "voltage": "5V USB",
+      "interface": "USB",
+      "description": "Portable USB power source"
+    },
+    "lm7805_regulator": {
+      "name": "LM7805 5V Voltage Regulator",
+      "type": "power",
+      "category": "regulator",
+      "price_usd": 0.80,
+      "voltage": "7-35V in, 5V out",
+      "interface": "Through-hole",
+      "description": "Stable 5V output from higher voltage"
+    }
+  },
+  "accessories": {
+    "breadboard_full": {
+      "name": "Full Size Breadboard",
+      "type": "accessory",
+      "category": "prototyping",
+      "price_usd": 5.00,
+      "voltage": "N/A",
+      "interface": "N/A",
+      "description": "830-point solderless breadboard"
+    },
+    "jumper_wires_mf": {
+      "name": "Jumper Wires (Male-to-Female) 40pcs",
+      "type": "accessory",
+      "category": "connections",
+      "price_usd": 3.00,
+      "voltage": "N/A",
+      "interface": "N/A",
+      "description": "Connecting wires for prototyping"
+    },
+    "resistor_pack": {
+      "name": "Resistor Kit (1/4W, 10 values x 20pcs)",
+      "type": "accessory",
+      "category": "components",
+      "price_usd": 3.00,
+      "voltage": "N/A",
+      "interface": "N/A",
+      "description": "Common resistor values pack"
+    },
+    "capacitor_pack": {
+      "name": "Capacitor Kit (Ceramic & Electrolytic)",
+      "type": "accessory",
+      "category": "components",
+      "price_usd": 4.00,
+      "voltage": "N/A",
+      "interface": "N/A",
+      "description": "Common capacitor values pack"
+    },
+    "push_button": {
+      "name": "Tactile Push Button (6mm)",
+      "type": "accessory",
+      "category": "input",
+      "price_usd": 0.20,
+      "voltage": "N/A",
+      "interface": "Through-hole",
+      "description": "Momentary switch for input"
+    },
+    "potentiometer_10k": {
+      "name": "10K Potentiometer",
+      "type": "accessory",
+      "category": "input",
+      "price_usd": 0.50,
+      "voltage": "N/A",
+      "interface": "Through-hole",
+      "description": "Variable resistor for analog input"
+    },
+    "usb_cable_micro": {
+      "name": "Micro USB Cable",
+      "type": "accessory",
+      "category": "connections",
+      "price_usd": 2.00,
+      "voltage": "5V",
+      "interface": "USB",
+      "description": "For programming and power"
+    },
+    "pcb_breadboard_adapter": {
+      "name": "Perfboard with Breadboard Adapter",
+      "type": "accessory",
+      "category": "prototyping",
+      "price_usd": 3.00,
+      "voltage": "N/A",
+      "interface": "N/A",
+      "description": "For permanent circuit assembly"
+    }
+  }
+}
